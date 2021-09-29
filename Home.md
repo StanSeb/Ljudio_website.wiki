@@ -6,7 +6,7 @@ Far from perfect but I'm super happy about my work
 
 Installs: 
 
-After cloning this repo locally, type: npm install
+After cloning this repo locally, type: 'npm install' (without '')
 to install all dependencies.
 
 To start, use npm run dev.
