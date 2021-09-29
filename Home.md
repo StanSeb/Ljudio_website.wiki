@@ -6,10 +6,7 @@ Far from perfect but I'm super happy about my work
 
 Installs: 
 
-npm i --save @fortawesome/fontawesome-svg-core
-npm install --save @fortawesome/free-solid-svg-icons
-npm install --save @fortawesome/react-fontawesome
-
-npm install react-youtube
+After cloning this repo locally, type: npm install
+to install all dependencies.
 
 To start, use npm run dev.
